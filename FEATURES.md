@@ -2,7 +2,7 @@
 
 Veylo is a password manager for organizing encrypted logins and important information, with platform-specific tools for using that information deliberately. The name draws on **veil and protection**: credentials remain covered until the user chooses to unlock, reveal, copy or fill them. Created by **ElctroZeus**, presented under **CodeLineCore**.
 
-This document describes **Android 0.28.0, Chrome 0.28.0 and Windows 0.29.0**. “Implemented” means present in these test builds; it does not imply that every device, browser form or connection has been validated. Veylo Link is separately identified as work in progress.
+This document describes **Android 0.30.0, Chrome 0.30.0 and Windows 0.30.0** (test release, 2026-11-23). “Implemented” means present in these test builds; it does not imply that every device, browser form or connection has been validated. Veylo Link is separately identified as work in progress.
 
 ## Vaults and protection
 
@@ -176,7 +176,7 @@ Concurrent differing edits can be retained as separate copies instead of silentl
 
 ### 41. Chrome local-sync companion — Windows helper for Chrome
 
-The companion package supplies the native transport needed by Chrome's local Wi-Fi sync flow. It carries bounded encrypted packets and requires no Python installation. It is different from the standalone Windows Veylo app. Chrome 0.28.0 still uses this separate helper; Windows 0.29.0 includes its own relay.
+The companion package supplies the native transport needed by Chrome's local Wi-Fi sync flow. It carries bounded encrypted packets and requires no Python installation. It is different from the standalone Windows Veylo app. Chrome 0.30.0 still uses this separate helper (companion 0.27.0, compatible with Chrome/Android 0.30.0); Windows 0.30.0 includes its own relay.
 
 ### 42. Integrated Windows local-sync relay — Windows
 
@@ -184,7 +184,7 @@ The standalone Windows application includes the private-network relay needed for
 
 ### 43. Bluetooth data sync — Android/Chrome, experimental and unresolved
 
-The Android and Chrome packages include Bluetooth Classic serial/RFCOMM sync code with pairing approval and encrypted record transfer. Phone discovery has failed in the user's setup, and this route is **not considered verified or fixed**. Windows 0.29.0 does not expose Bluetooth data sync. Successful keyboard Auto-Type is not evidence that this data transport works.
+The Android and Chrome packages include Bluetooth Classic serial/RFCOMM sync code with pairing approval and encrypted record transfer. Phone discovery has failed in the user's setup, and this route is **not considered verified or fixed**. Windows 0.30.0 does not expose Bluetooth data sync. Successful keyboard Auto-Type is not evidence that this data transport works.
 
 ## Appearance and Windows packaging
 

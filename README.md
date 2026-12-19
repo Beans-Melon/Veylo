@@ -19,9 +19,13 @@ Created by **ElctroZeus** · **CodeLineCore**
 | [Chrome extension ZIP](https://github.com/Beans-Melon/Veylo/releases/download/v0.30.0-test/Veylo-0.30.0-Chrome.zip) | 0.30.0 | Desktop Chrome 133+ |
 | [Chrome Wi-Fi sync companion](https://github.com/Beans-Melon/Veylo/releases/download/test-2026-11-23/Veylo-0.27.0-Windows-Companion.zip) | 0.27.0 | Windows x64; compatible with Chrome/Android 0.30.0 |
 
-Version 0.30.0 adds Cloudflare-backed GitHub update notices on Android, Windows and Chrome. Platform features still differ.
+Version 0.30.0 (test release, 2026-11-23) adds Cloudflare-backed GitHub update notices on Android, Windows and Chrome. Platform features still differ.
 
 The update guide and SHA-256 checksums are attached to the release. This repository hosts the product site and documentation. Separate application source archives are not currently published.
+
+## In-app updates — 0.30.0
+
+The bottom **Update to latest version of Veylo** button checks the published GitHub builds through Cloudflare. Its white border pulses only when a newer version is known; reduced-motion preferences disable animation. **Settings → Updates** provides manual checking and an automatic-check toggle. Checks run while the interface is open, at most once every six hours. Installation stays manual. No vault data is sent; ordinary connection metadata reaches Cloudflare. Install 0.30.0 manually once to gain this feature.
 
 ## Full feature documentation
 
@@ -69,7 +73,3 @@ See [SECURITY.md](SECURITY.md). Never include real passwords, vault files, unloc
 **Veylo** draws on the idea of a veil: a protective layer the user chooses when to lift. The interface aims to make revealing, copying, filling and transferring credentials explicit actions.
 
 No additional open-source license is granted by this repository. Bundled third-party components retain their own licenses in the source and application packages.
-
-## In-app updates — 0.30.0
-
-The bottom **Update to latest version of Veylo** button checks the published GitHub builds through Cloudflare. Its white border pulses only when a newer version is known; reduced-motion preferences disable animation. **Settings → Updates** provides manual checking and an automatic-check toggle. Checks run while the interface is open, at most once every six hours. Installation stays manual. No vault data is sent; ordinary connection metadata reaches Cloudflare. Install 0.30.0 manually once to gain this feature.
