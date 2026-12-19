@@ -1,10 +1,10 @@
-# Veylo for Windows — Test Build 0.29.0
+# Veylo for Windows — Test Build 0.30.0
 
-Standalone Windows 10/11 x64 desktop application, based on Veylo 0.28.0. Created by ElctroZeus. No Python, Google account, Google Cloud setup, or separately installed sync helper is required.
+Standalone Windows 10/11 x64 desktop application, Veylo 0.30.0 test build (2026-11-23). Version 0.30.0 adds in-app update notices; see the README update section for how update checks work and what metadata they send. Created by ElctroZeus. No Python, Google account, Google Cloud setup, or separately installed sync helper is required.
 
 ## Install and open
 
-1. Run `Veylo-0.29.0-Windows-Setup.exe`. Choose your installation folder and finish setup.
+1. Run `Veylo-0.30.0-Windows-Setup.exe`. Choose your installation folder and finish setup.
 2. Open **Veylo** from the Start menu or desktop shortcut.
 3. Choose **Create new vault** or **Restore encrypted backup**.
 
@@ -31,7 +31,7 @@ For an additional vault, use the top **Create new vault** control, then choose *
 - Import from supported CSV and 1Password export formats; reviewed merges.
 - CSV export with credential verification; encrypted `.vvlt` backups.
 - Custom profile image, background color, and readable text contrast.
-- Local Wi-Fi pairing and sync with Veylo Android 0.28.0 or newer, using the existing record and encrypted transport protocols.
+- Local Wi-Fi pairing and sync with Veylo Android 0.30.0 (0.28.0 or newer), using the existing record and encrypted transport protocols.
 - Idle lock after 60 seconds, lock on minimization and Windows session lock/suspend.
 - Clipboard value clearing after 30 seconds if unchanged. Clipboard history and other applications can retain copies.
 
